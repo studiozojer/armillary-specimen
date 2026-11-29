@@ -1,6 +1,6 @@
 # Armillary Specimen
 
-Armillary is a routing system for working with AI agents. It prepares an agent’s **cognitive lightcone** by choosing the context and perspective it starts with and giving it paths to the knowledge it may need as the work unfolds. The aim is to start a session already oriented to the work and aligned with how we want to approach it.
+Armillary is a routing system for working with AI agents. It prepares an agent’s [**cognitive lightcone**](https://reading.supply/@pageofswrds/the-cognitive-lightcone-3yEWb8) by choosing the context and perspective it starts with and giving it paths to the knowledge it may need as the work unfolds. The aim is to start a session already oriented to the work and aligned with how we want to approach it.
 
 An **operator** brings a particular perspective, way of working, and set of responsibilities. Tycho brings a reflective lens, an archetype graph, and continuity through a journal. Other operators can bring different readings of the same situation, such as a designer’s eye for how an interaction feels or a provenance lens for tracing how a decision was reached. The model runs the session. The operator’s files give it a starting perspective and a way to find the context it needs.
 
