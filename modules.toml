@@ -1,0 +1,9 @@
+[[operators]]
+name = "tycho"
+path = "operators/tycho"
+boot = ["operators/tycho/worldview.md", "operators/tycho/AGENTS.md"]
+
+[[protocols]]
+name = "board"
+source = "commons/board-practice.md"
+load = "boot"
