@@ -1,0 +1,26 @@
+---
+role: law
+aliases: [conservation law, coupled entropy, spiritual condensation]
+tags: [kairos-engine, live-thread, essay-active]
+---
+# Entropy duality
+
+The base concept of [entropy](entropy.md) — the arrow, dispersal, the second law — is the ground this framework builds on.
+
+Material entropy can only increase. Energy disperses — concentrated becomes diffuse. The sun does not give the earth energy (energy in roughly equals energy out). It gives low entropy — dense packets that the earth spends to organize its surface before radiating the same energy back as diffuse infrared.
+
+The proposed counterpart: spiritual entropy can only decrease. Where material energy disperses, something else condenses. The working term for that something is knowledge — with understanding, wisdom, and love as different lenses on the same underlying subject, not as synonyms in the collapsing sense but in the complementarity sense (see [dynamic complementarity](dynamic-complementarity.md)). Experience is the mechanism. Every experience condenses knowledge. Material dispersal funds spiritual condensation. The two are coupled. The arrow of entropy is not a violation of the universe's pattern of balance — it is one half of a deeper balance operating across two substrates.
+
+Status: structural intuition with internal coherence. Not yet testable in conventional terms. Taken seriously as a framework to think with and push on.
+
+## Connection to [waves](waves.md)
+
+Waves are how energy disperses. The sun radiates electromagnetic waves; the earth absorbs low-entropy concentrated packets and re-emits high-entropy diffuse infrared. Material entropy increases through wave propagation.
+
+But waves are also how pattern propagates. Information travels as waves — modulated signals, structured vibrations, bioelectric pulses through gap junctions. The wave does not care whether it carries noise or signal. The structure imposed on it — the modulation — is where knowledge lives.
+
+This is the coupling point. Material entropy increases through wave propagation (energy disperses). Spiritual entropy decreases through wave modulation (pattern condenses). The wave is the shared mechanism. The same physical process that spreads energy also concentrates knowledge — depending on which substrate you attend to.
+
+## Live thread: measurement
+
+Material entropy is third-person verifiable — two observers can agree on a number. The phenomenology of spiritual experience (the gravitational pull of a crush, the felt sense of understanding arriving) is first-person observable but not independently calibratable. This may be a genuine boundary condition: spiritual entropy is measurable only from within. That is not the same as saying it is not real. It is saying it plays by different epistemic rules than the material side. If the framework claims these are two halves of one balance, the asymmetry in how they can be known needs to be accounted for.

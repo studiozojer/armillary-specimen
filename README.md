@@ -1,17 +1,15 @@
 # Armillary Specimen
 
-How does an AI assistant pick up where it left off when you start a new conversation? Here’s one example. We call the assistant **Tycho**. Some of what shapes the way Tycho responds lives in ordinary text files. You can read those files here.
+Armillary is a routing system for working with AI agents. It prepares an agent’s **cognitive lightcone** by choosing the context and perspective it starts with and giving it paths to the knowledge it may need as the work unfolds. The aim is to start a session already oriented to the work and aligned with how we want to approach it.
 
-## A mistake Tycho could learn from
+An **operator** brings a particular perspective, way of working, and set of responsibilities. Tycho brings a reflective lens, an archetype graph, and continuity through a journal. Other operators can bring different readings of the same situation, such as a designer’s eye for how an interaction feels or a provenance lens for tracing how a decision was reached. The model runs the session. The operator’s files give it a starting perspective and a way to find the context it needs.
 
-Someone wanted to know what would happen if they tapped “Get” in an app while signed out. Tycho checked what the server did and said the person would see an error. But the app checked whether the person was signed in before it ever contacted the server. Tycho had tested one thing and answered a question about another. [Read the journal entry](operators/tycho/journal/july-12.md).
+The **commons** holds project context, working philosophy, shared decisions, and skills that operators can apply to specific work. For example, the daoUI skill draws on the design system’s philosophy and review evidence to guide interface work across projects.
 
-That experience became a line in the instructions Tycho reads when a new conversation begins: **“Verify the subject, not just the claim.”** That’s one way a past conversation can shape a future one. [Read Tycho’s opening instructions](operators/tycho/AGENTS.md).
+## Walk through the files
 
-## Where Armillary fits
+1. Start with the [router instructions](AGENTS.md) and [composition manifest](modules.toml). The manifest declares the operators, the commons, and when to read each protocol.
+2. Follow `@tycho` into [Tycho’s boot](operators/tycho/AGENTS.md). His [worldview](operators/tycho/worldview.md) gives the session a starting perspective. The [archetype graph](operators/tycho/graphs/archetypes/README.md) and [journal](operators/tycho/journal/README.md) give it places to go when the work needs more context.
+3. Open the [commons](commons/README.md). Follow the [daoUI design skill](commons/skills/daoui-design/SKILL.md) into the [design philosophy](commons/projects/daoui/philosophy.md) and a [review from Jera](commons/projects/jera/thread-pull-to-refresh.md) to see how a shared practice connects to a real project.
 
-Armillary is how we organize the files and decide which ones an assistant reads. When a message begins with `@tycho`, Armillary directs the AI to Tycho’s notes. We call that collection of identity, ideas, and practices an *operator*. [See how Armillary chooses what to read](AGENTS.md).
-
-Inside Tycho’s folder there’s also a small graph of *archetypes*. These are recurring ideas Tycho uses to think through a question. The graph is made of links between notes. One describes how practice helps you recognize a pattern. Its neighbor asks how you can tell whether that recognition is trustworthy. [See the two ideas side by side](operators/tycho/worldview.md).
-
-The files here are shortened selections from the working setup.
+This repository is a standalone example you can browse on GitHub. The files are drawn from the working Armillary and adapted for this walkthrough.

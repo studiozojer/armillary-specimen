@@ -4,6 +4,11 @@ note = "Reflection, archetype graph, and journal continuity."
 path = "operators/tycho"
 boot = ["operators/tycho/worldview.md", "operators/tycho/AGENTS.md"]
 
+[[commons]]
+name = "commons"
+path = "commons"
+note = "Shared projects, philosophy, skills, and handoffs."
+
 [[protocols]]
 name = "board"
 source = "commons/board-practice.md"
@@ -14,3 +19,15 @@ name = "check-recognition"
 source = "commons/check-recognition.md"
 load = "on-demand"
 when = "The reader asks how to check whether a recognized pattern is supported by evidence."
+
+[[protocols]]
+name = "daoui-design"
+source = "commons/skills/daoui-design/SKILL.md"
+load = "on-demand"
+when = "The work is designing or reviewing an interface that draws on daoUI."
+
+[[protocols]]
+name = "atproto-development"
+source = "commons/skills/atproto-development/SKILL.md"
+load = "on-demand"
+when = "The work concerns identity, record ownership, indexing, or permissions in an ATproto project."
