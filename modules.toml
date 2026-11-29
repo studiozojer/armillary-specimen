@@ -1,5 +1,6 @@
 [[operators]]
 name = "tycho"
+note = "Reflection, archetype graph, and journal continuity."
 path = "operators/tycho"
 boot = ["operators/tycho/worldview.md", "operators/tycho/AGENTS.md"]
 
@@ -7,3 +8,9 @@ boot = ["operators/tycho/worldview.md", "operators/tycho/AGENTS.md"]
 name = "board"
 source = "commons/board-practice.md"
 load = "boot"
+
+[[protocols]]
+name = "check-recognition"
+source = "commons/check-recognition.md"
+load = "on-demand"
+when = "The reader asks how to check whether a recognized pattern is supported by evidence."
