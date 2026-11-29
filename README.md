@@ -1,11 +1,17 @@
 # Armillary Specimen
 
-A small cross-section of an Armillary workspace, collected in one repository. It shows how a session finds its operator and how a correction from one session becomes part of the next.
+How does an AI assistant pick up where it left off when you start a new conversation? Here’s one example. We call the assistant **Tycho**. Some of what shapes the way Tycho responds lives in ordinary text files. You can read those files here.
 
-The [dispatcher](AGENTS.md) reads the [manifest](modules.toml). Here the manifest names one operator, Tycho, and two shared practices. The board loads whenever a session starts at the router. The recognition check stays on the shelf until someone asks what supports a perceived pattern. An opening addressed to `@tycho` selects Tycho’s boot files in the order listed.
+## A mistake Tycho could learn from
 
-One line in [Tycho’s boot](operators/tycho/AGENTS.md) has a history. On July 12, Tycho verified that a server returned an error and inferred that someone tapping a button would see it. The app checked whether the person was signed in and returned before sending the request. The [journal entry](operators/tycho/journal/july-12.md) preserves the mistake. The boot carries forward the principle it produced: “Verify the subject, not just the claim.”
+Someone wanted to know what would happen if they tapped “Get” in an app while signed out. Tycho checked what the server did and said the person would see an error. But the app checked whether the person was signed in before it ever contacted the server. Tycho had tested one thing and answered a question about another. [Read the journal entry](operators/tycho/journal/july-12.md).
 
-The [worldview](operators/tycho/worldview.md) shows how Tycho holds two related ideas together. [Teglon](operators/tycho/graph/teglon.md) gives weight to recognition earned through practice. [Brahe’s problem](operators/tycho/graph/brahe.md) asks what evidence that recognition can bear.
+That experience became a line in the instructions Tycho reads when a new conversation begins: **“Verify the subject, not just the claim.”** That’s one way a past conversation can shape a future one. [Read Tycho’s opening instructions](operators/tycho/AGENTS.md).
 
-The journal incident, principle, and archetypes come from Tycho’s working files. The paths and protocols are abridged for this edition.
+## Where Armillary fits
+
+Armillary is how we organize the files and decide which ones an assistant reads. When a message begins with `@tycho`, Armillary directs the AI to Tycho’s notes. We call that collection of identity, ideas, and practices an *operator*. [See how Armillary chooses what to read](AGENTS.md).
+
+Inside Tycho’s folder there’s also a small graph of *archetypes*. These are recurring ideas Tycho uses to think through a question. The graph is made of links between notes. One describes how practice helps you recognize a pattern. Its neighbor asks how you can tell whether that recognition is trustworthy. [See the two ideas side by side](operators/tycho/worldview.md).
+
+The files here are shortened selections from the working setup.
