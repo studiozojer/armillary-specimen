@@ -1,4 +1,4 @@
-# Inside an Armillary session
+# Armillary Specimen
 
 Follow one question through a small edition of Tycho's working files. Armillary is the router. An operator is the identity and practices a model takes up for a session. The commons holds practices that multiple operators can use.
 
